@@ -1555,3 +1555,95 @@ h2 em {
     transition-duration: 0.01ms !important;
   }
 }
+
+.health-page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1.25rem;
+  background:
+    linear-gradient(90deg, rgba(37, 99, 235, 0.055) 1px, transparent 1px),
+    linear-gradient(rgba(37, 99, 235, 0.055) 1px, transparent 1px),
+    var(--paper);
+  background-size: 46px 46px;
+}
+
+.health-card {
+  width: min(100%, 640px);
+  padding: clamp(2rem, 6vw, 4.5rem);
+  border: 1px solid var(--line);
+  background: var(--white);
+  box-shadow: 18px 22px 0 rgba(37, 99, 235, 0.1);
+}
+
+.health-card img {
+  width: 145px;
+  height: auto;
+  margin-bottom: 3.5rem;
+}
+
+.health-eyebrow {
+  margin: 0 0 1rem;
+  color: var(--blue);
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.health-card h1 {
+  margin: 0;
+  font-size: clamp(3rem, 9vw, 5.5rem);
+  font-weight: 900;
+  letter-spacing: -0.065em;
+  line-height: 0.95;
+}
+
+.health-status {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 2.5rem;
+  color: #15803d;
+  font-size: 1.05rem;
+}
+
+.health-status span {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.14);
+}
+
+.health-card > p:not(.health-eyebrow) {
+  margin: 1.25rem 0 2.5rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.health-card a {
+  display: inline-flex;
+  min-height: 3.25rem;
+  align-items: center;
+  padding: 0 1.25rem;
+  background: var(--ink);
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 540px) {
+  .health-card {
+    padding: 2rem 1.5rem;
+    box-shadow: 10px 12px 0 rgba(37, 99, 235, 0.1);
+  }
+
+  .health-card img {
+    width: 125px;
+    margin-bottom: 3rem;
+  }
+}
