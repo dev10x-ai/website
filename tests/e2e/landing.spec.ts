@@ -31,6 +31,7 @@ test("landing Dev10x apresenta a execução verificável em desktop", async ({
   await expect(
     page.getByRole("link", { name: "Ver o fluxo", exact: true }),
   ).toBeVisible();
+  await expect(page.getByText("Codex · gpt-5.6-sol · low", { exact: true })).toBeVisible();
 
   await expect(page.locator("body")).not.toContainText(/Symphony/i);
 
@@ -67,7 +68,7 @@ test("landing Dev10x apresenta a execução verificável em desktop", async ({
   expect(browserProblems).toEqual([]);
 
   await page.screenshot({
-    path: "test-results/screens/dev-1-landing-dev10x-execucao-verificavel-desktop-full.png",
+    path: "test-results/screens/vin-3-landing-dev10x-sessao-codex-desktop-full.png",
     fullPage: true,
   });
 });
@@ -83,6 +84,7 @@ test("landing Dev10x permanece íntegra em viewport mobile", async ({ page }) =>
       exact: true,
     }),
   ).toBeVisible();
+  await expect(page.getByText("Codex · gpt-5.6-sol · low", { exact: true })).toBeVisible();
 
   const hasHorizontalOverflow = await page.evaluate(
     () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
@@ -90,7 +92,7 @@ test("landing Dev10x permanece íntegra em viewport mobile", async ({ page }) =>
   expect(hasHorizontalOverflow).toBe(false);
 
   await page.screenshot({
-    path: "test-results/screens/dev-1-landing-dev10x-execucao-verificavel-mobile-full.png",
+    path: "test-results/screens/vin-3-landing-dev10x-sessao-codex-mobile-full.png",
     fullPage: true,
   });
 });

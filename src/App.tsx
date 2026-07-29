@@ -115,7 +115,7 @@ export function App() {
 
             <div className="execution-panel" aria-label="Execução Dev10x em andamento">
               <div className="panel-topline">
-                <span>dev10x / run-042</span>
+                <span>Codex · gpt-5.6-sol · low</span>
                 <span className="live-status">
                   <i aria-hidden="true" />
                   em execução
