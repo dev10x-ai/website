@@ -53,7 +53,7 @@ function CheckIcon() {
   );
 }
 
-export function App() {
+function LandingPage() {
   return (
     <>
       <a className="skip-link" href="#conteudo">
@@ -431,5 +431,31 @@ export function App() {
         <small>© 2026 Dev10x</small>
       </footer>
     </>
+  );
+}
+
+function HealthPage() {
+  return (
+    <main className="health-page" aria-label="Health do sistema">
+      <section className="health-card" aria-labelledby="health-title">
+        <img src="/dev10x/dev10x_logo_color.png" alt="Dev10x" />
+        <p className="health-eyebrow">Health check</p>
+        <h1 id="health-title">Status do sistema</h1>
+        <div className="health-status" role="status">
+          <span aria-hidden="true" />
+          <strong>Operacional</strong>
+        </div>
+        <p>Todos os serviços estão funcionando normalmente.</p>
+        <a href="/">Voltar para o início</a>
+      </section>
+    </main>
+  );
+}
+
+export function App() {
+  return /^\/health\/?$/.test(window.location.pathname) ? (
+    <HealthPage />
+  ) : (
+    <LandingPage />
   );
 }
