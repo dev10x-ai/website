@@ -441,7 +441,7 @@ function HealthPage() {
         <img src="/dev10x/dev10x_logo_color.png" alt="Dev10x" />
         <p className="health-eyebrow">Health check</p>
         <h1 id="health-title">Status do sistema</h1>
-        <div className="health-status" role="status">
+        <div className="health-status" role="status" aria-label="Operacional">
           <span aria-hidden="true" />
           <strong>Operacional</strong>
         </div>
